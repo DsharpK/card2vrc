@@ -1,0 +1,50 @@
+{
+  "name": "example",
+  "description": "예시. 자신의 아바타에 맞게 오브젝트·블렌드셰이프 이름을 바꾼다",
+  "avatar_root": "MyAvatarRoot",
+  "armature": "Armature",
+  "body_meshes": [
+    "Body"
+  ],
+  "head_meshes": [
+    "Head"
+  ],
+  "extra_joints": {
+    "left_toes": "Left Toe",
+    "right_toes": "Right Toe"
+  },
+  "hide_with_hair": [
+    "Hair",
+    "HairAccessory"
+  ],
+  "hide_with_head_accessories": [
+    "Ears"
+  ],
+  "hide_with_tail": [
+    "Tail"
+  ],
+  "reference_materials": {
+    "cloth": "Cloth_Material",
+    "hair": "Hair_Material"
+  },
+  "shrink_shapes": {
+    "Body": [
+      "Shrink_Chest",
+      "Shrink_Hips",
+      "Shrink_UpperArm_L",
+      "Shrink_UpperArm_R"
+    ]
+  },
+  "foot_states": {
+    "mesh": "Body",
+    "states": {
+      "flat": {
+        "Heels_OFF": 100
+      },
+      "low": {},
+      "high": {
+        "Heels_ON": 100
+      }
+    }
+  }
+}

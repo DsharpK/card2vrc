@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+output/
+work/
+build/
+refs/
+third_party/
+unity_builder/
+profiles/*/unity/
+profiles/*
+!profiles/example/
+config/settings.json
